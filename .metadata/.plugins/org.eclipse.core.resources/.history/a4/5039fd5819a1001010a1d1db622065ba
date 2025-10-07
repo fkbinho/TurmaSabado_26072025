@@ -1,0 +1,10 @@
+package primeiro_programa;
+
+import ap_02082025.Pessoa;
+
+public class Main {
+	public static void main(String[] args) {
+		Pessoa pessoa = new Pessoa();
+	}
+
+}

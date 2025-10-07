@@ -1,0 +1,29 @@
+package model;
+
+public class Carro extends Veiculo {
+	public int lugares;
+
+	// Construtor
+	public Carro() {
+		cor = "Branco";
+	}
+	
+	public Carro(String cor){
+		this.cor = cor;
+	}
+	
+	public Carro(String marca, String cor){
+		this.marca = marca;
+		this.cor = cor;
+
+	}
+	
+	public Carro(String marca, String modelo, int ano, String cor){
+		this.marca = marca;
+		this.modelo = modelo;
+		this.ano = ano;
+		this.cor = cor;
+		this.velocidade = 0;
+	}
+	
+}

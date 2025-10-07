@@ -1,0 +1,41 @@
+package model;
+
+public class Carro {
+	
+
+	// Construtor
+	public Carro() {
+		cor = "Branco";
+	}
+	
+	public Carro(String cor){
+		this.cor = cor;
+	}
+	
+	public Carro(String marca, String cor){
+		this.marca = marca;
+		this.cor = cor;
+
+	}
+	
+	public Carro(String marca, String modelo, int ano, String cor){
+		this.marca = marca;
+		this.modelo = modelo;
+		this.ano = ano;
+		this.cor = cor;
+		this.velocidade = 0;
+	}
+	
+	public void ligar(){
+		System.out.println("O carro está ligado");
+	}
+
+	public void desligar(){
+		System.out.println("O carro está desligado");
+	}
+	
+	public int acelerar(int aceleracao){
+		velocidade = velocidade + aceleracao;
+		return velocidade;
+	}
+}

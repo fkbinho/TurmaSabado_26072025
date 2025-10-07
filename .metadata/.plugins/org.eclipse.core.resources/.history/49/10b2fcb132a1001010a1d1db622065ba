@@ -1,0 +1,21 @@
+package model;
+
+public class Carro extends Veiculo {
+	public int lugares;
+
+	@Override
+	public void ligar() {
+		System.out.println("O carro " + marca + " está ligado");
+	}
+	
+	@Override
+	public String toString() {
+		return "Carro: " + 
+				"\nlugares = " + lugares + 
+				"\nmarca = " + marca +
+				"\nmodelo = " + modelo + 
+				"\nano = " + ano + 
+				"\nvelocidade = " + velocidade + 
+				"\ncor = " + cor;
+	}
+}

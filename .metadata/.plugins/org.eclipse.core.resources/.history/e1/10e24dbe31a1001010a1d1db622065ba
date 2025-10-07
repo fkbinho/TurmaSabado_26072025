@@ -1,0 +1,33 @@
+package model;
+
+public class Veiculo {
+	
+	public String marca;
+	public String modelo;
+	public int ano;
+	public int velocidade;
+	public String cor;
+	
+	public void ligar(){
+		System.out.println("O veiculo " + marca + " está ligado");
+	}
+
+	public void desligar(){
+		System.out.println("O carro está desligado");
+	}
+	
+	public int acelerar(int aceleracao){
+		velocidade = velocidade + aceleracao;
+		return velocidade;
+	}
+	
+	@Override
+	public String toString() {
+		return "Veiculo "+ 
+				"\n[marca=" + marca +
+				"\n, modelo=" + modelo + 
+				"\n, ano=" + ano + 
+				"\n, velocidade=" + velocidade + 
+				"\n, cor=" + cor + "]";
+	}
+}
