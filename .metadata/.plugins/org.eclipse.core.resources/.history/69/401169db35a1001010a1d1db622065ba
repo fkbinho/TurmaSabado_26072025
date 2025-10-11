@@ -1,9 +1,0 @@
-package model;
-
-public class Caminhao {
-
-	public void ligar() {
-		System.out.println("O caminhão" + modelo + " está ligado");
-	}
-
-}

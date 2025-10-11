@@ -1,8 +1,0 @@
-package view;
-
-public class Menu {
-
-	public static void startsApp() {
-		System.out.println("Iniciando a aplicação...");
-	}
-}
